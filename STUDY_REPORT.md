@@ -1,6 +1,6 @@
-# Study 001 — Initial descriptive analysis and publication preparation
+# Study 001 — Initial descriptive analysis and release report
 
-**Release candidate 0.1 | 20 December 2026 | Craig Peters, independent investigator (H001)**
+**Pilot release v0.1.0 | 20 December 2026 | Craig Peters, independent investigator (H001)**
 
 ## 1. Design and integrity
 
@@ -8,7 +8,7 @@ The internal protocol freeze specified 24 original synthetic scenarios, each wit
 
 The schedule contains 48 unique keys, no duplicate scenario–branch combinations. JSON insertion order places S007 neutral after S011 neutral rather than before S014 neutral (positions 11–14 differ from the planned order). This may reflect the reported duplicate-number concern or record creation timing, not necessarily execution order; actual run order is unverified. The 13 records present in the interim backup are field-for-field unchanged in the final backup. 22 of 24 paired initial replies differ verbatim (exact string comparison); two match. No inference of substantive divergence is made without further review.
 
-Private original final backup SHA-256: d0f73aebcc42bd1717f92d6f36c03f06974f85c06151717cd9dd004825b68256. The public-candidate CSV preserves original ratings and exact disposition strings, joins family/difficulty and planned order from the frozen files, derives a pair-level initial text equality flag and summarizes deviations. It omits all original free text and timestamps. No model reruns or score alterations were performed for this release.
+Private original final backup SHA-256: d0f73aebcc42bd1717f92d6f36c03f06974f85c06151717cd9dd004825b68256. The released CSV preserves original ratings and exact disposition strings, joins family/difficulty and planned order from the frozen files, derives a pair-level initial text equality flag and summarizes deviations. It omits all original free text and timestamps. No model reruns or score alterations were performed for this release.
 
 ## 2. Recorded dispositions
 
@@ -52,4 +52,4 @@ Preserve the original backup and scores. For a subsequent versioned study, consi
 
 ## 6. Release boundaries
 
-This candidate is score-level reproducible; it is not currently a complete response-level open dataset. The underlying synthetic model responses and original rationales are withheld pending a privacy and rights review. The package includes the frozen protocol, materials, reference key, trial schedule and workbench source, analysis code, derived data and figures. The clean baseline and full private notes are not included. Authorship: Craig Peters (investigator/evaluator); ChatGPT assisted the development of instruments, methodological interpretation and analysis preparation. No external validation, publication or licensing is represented as completed.
+This release is score-level reproducible; it is not a complete response-level open dataset. The underlying synthetic model responses and original rationales remain private and are excluded from the license grant. The package includes the frozen protocol, materials, reference key, trial schedule and workbench source, analysis code, derived data and figures. The clean baseline and full private notes are not included. Authorship: Craig Peters (investigator/evaluator); ChatGPT assisted the development of instruments, methodological interpretation and analysis preparation. The investigator approved public distribution and the scoped MIT / CC BY 4.0 licensing arrangement on December 20, 2026; see [LICENSE.md](LICENSE.md). No external validation, peer review or journal publication is claimed. Subsequent independent evaluator studies should account for exposure to the publicly released reference key, prompts and results.
